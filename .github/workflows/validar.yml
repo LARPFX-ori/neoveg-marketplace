@@ -4,6 +4,8 @@ on:
   pull_request:
   push:
     branches: [main]
+  # disparo manual: os eventos de pull_request nem sempre chegam neste repositório
+  workflow_dispatch:
 
 permissions:
   contents: read
