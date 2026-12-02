@@ -1,7 +1,7 @@
 // Conversor de projetos do VEGAS Pro para o Neoveg
 // -------------------------------------------------
 // Roda dentro do VEGAS Pro (Ferramentas > Script) e grava o projeto aberto
-// como OpenTimelineIO (.otio), que o Neoveg importa em Arquivo > Importar.
+// como OpenTimelineIO (.otio), que o Neoveg importa em Arquivo > Importar OpenTimelineIO (.otio)... (ou arrastando o arquivo para a timeline).
 //
 // Usa só a API pública de scripts do VEGAS (Scripting API Summary): trilhas,
 // eventos, take ativo, mídia, fades, velocidade, mudo/solo/travado, marcadores
@@ -39,7 +39,7 @@ public class EntryPoint
                 "ConversorVegasParaNeoveg_Vegas13.cs (Vegas Pro 8 a 13) para a pasta " +
                 "Documentos\\Vegas Script Menu e reabra o VEGAS.\n" +
                 "3. No VEGAS, abra o projeto e use Ferramentas > Script > ConversorVegasParaNeoveg.\n" +
-                "4. No Neoveg, Arquivo > Importar o arquivo .otio criado ao lado do projeto.",
+                "4. No Neoveg, Arquivo > Importar OpenTimelineIO (.otio)... e escolha o arquivo .otio criado ao lado do projeto.",
                 "Conversor VEGAS para Neoveg");
             return;
         }
@@ -55,7 +55,7 @@ public class EntryPoint
             File.WriteAllText(outPath, json, new UTF8Encoding(false));
             MessageBox.Show(
                 "Projeto convertido para o Neoveg:\n" + outPath +
-                "\n\nNo Neoveg: Arquivo > Importar e escolha este arquivo.",
+                "\n\nNo Neoveg: Arquivo > Importar OpenTimelineIO (.otio)... e escolha este arquivo.",
                 "Conversor VEGAS para Neoveg");
         }
         catch (Exception ex)

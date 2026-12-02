@@ -15,18 +15,18 @@
       "arquivos": [
         {
           "caminho": "ConversorVegasParaNeoveg.cs",
-          "tamanho": 12116,
-          "sha256": "31f9e58e52466c530d033bcedd24b634e6e3bef72b0acbadab58c80d6e217798"
+          "tamanho": 12246,
+          "sha256": "fe6c02acdfb589dc89271076cd288545901375a9f27616a51b8785d38b925074"
         },
         {
           "caminho": "ConversorVegasParaNeoveg_Vegas13.cs",
-          "tamanho": 12100,
-          "sha256": "de1e76efeec82c83f3c31fb16a59aa3090079f91d286187bb12327cbdfebdb40"
+          "tamanho": 12230,
+          "sha256": "54e7efb4e8c6a698dbb4861f62a22a71c6d8eb9c6e8d1c98fd9caad94a2d944c"
         },
         {
           "caminho": "LEIA-ME.md",
-          "tamanho": 2498,
-          "sha256": "d4c6e12c402e54669af0698e107dda496ef40429ae906df5b6b4ae0d4abd0bb3"
+          "tamanho": 2591,
+          "sha256": "f6df08fbde50849b7375d127b85f691cd166ae878519d9da22f39d2c3a3a6e36"
         }
       ],
       "tags": [

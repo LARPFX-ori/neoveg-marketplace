@@ -1,6 +1,6 @@
 # Conversor VEGAS para Neoveg
 
-Leva um projeto do VEGAS Pro para o Neoveg. O script roda **dentro do VEGAS Pro**: lê o projeto aberto pela API pública de scripts do VEGAS e grava um arquivo OpenTimelineIO (`.otio`) ao lado do projeto. O Neoveg abre esse arquivo em **Arquivo > Importar**.
+Leva um projeto do VEGAS Pro para o Neoveg. O script roda **dentro do VEGAS Pro**: lê o projeto aberto pela API pública de scripts do VEGAS e grava um arquivo OpenTimelineIO (`.otio`) ao lado do projeto. O Neoveg abre esse arquivo em **Arquivo > Importar OpenTimelineIO (.otio)...**, ou arrastando o arquivo para a timeline.
 
 O Neoveg não abre o `.veg` diretamente: o formato é fechado, sem especificação pública. Por isso a conversão passa pelo próprio VEGAS.
 
@@ -19,7 +19,7 @@ Os dois fazem a mesma coisa; só muda o nome da API (`ScriptPortal.Vegas` ou `So
 2. Copie o arquivo da sua versão para a pasta `Documentos\Vegas Script Menu` (crie a pasta se ela não existir) e reabra o VEGAS.
 3. No VEGAS, abra o projeto e use **Ferramentas > Script > ConversorVegasParaNeoveg**.
 4. O arquivo `.otio` fica ao lado do `.veg`, com o mesmo nome. Se o projeto ainda não foi salvo, o script pergunta onde gravar.
-5. No Neoveg, **Arquivo > Importar** e escolha o `.otio`.
+5. No Neoveg, **Arquivo > Importar OpenTimelineIO (.otio)...** e escolha o `.otio`.
 
 Pelo botão **Executar** da Loja o script roda no Neoveg e só mostra estas instruções.
 
