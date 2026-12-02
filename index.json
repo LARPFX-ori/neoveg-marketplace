@@ -2,6 +2,41 @@
   "versao_formato": 1,
   "pacotes": [
     {
+      "id": "conversor-vegas-para-neoveg",
+      "nome": "Conversor VEGAS para Neoveg",
+      "descricao": "Script para rodar dentro do VEGAS Pro (8 ou mais novo): grava o projeto aberto como .otio ao lado do .veg, para importar no Neoveg. Converte trilhas, eventos, velocidade, fades, mudo/solo, crossfades, marcadores e formato do projeto; efeitos e envelopes ainda não. Instruções no LEIA-ME.md.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.5.0",
+      "entrada": "ConversorVegasParaNeoveg.cs",
+      "arquivos": [
+        {
+          "caminho": "ConversorVegasParaNeoveg.cs",
+          "tamanho": 12116,
+          "sha256": "31f9e58e52466c530d033bcedd24b634e6e3bef72b0acbadab58c80d6e217798"
+        },
+        {
+          "caminho": "ConversorVegasParaNeoveg_Vegas13.cs",
+          "tamanho": 12100,
+          "sha256": "de1e76efeec82c83f3c31fb16a59aa3090079f91d286187bb12327cbdfebdb40"
+        },
+        {
+          "caminho": "LEIA-ME.md",
+          "tamanho": 2498,
+          "sha256": "d4c6e12c402e54669af0698e107dda496ef40429ae906df5b6b4ae0d4abd0bb3"
+        }
+      ],
+      "tags": [
+        "vegas",
+        "conversao",
+        "importacao",
+        "otio"
+      ]
+    },
+    {
       "id": "fades-nos-eventos-selecionados",
       "nome": "Fades nos eventos selecionados",
       "descricao": "Aplica fade de entrada e de saída de meio segundo em todos os eventos selecionados, sem passar da metade de cada evento.",
