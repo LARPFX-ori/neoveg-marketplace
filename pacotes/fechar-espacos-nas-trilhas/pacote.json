@@ -1,0 +1,19 @@
+{
+  "id": "fechar-espacos-nas-trilhas",
+  "nome": "Fechar espaços nas trilhas",
+  "descricao": "Nas trilhas selecionadas, puxa cada evento para encostar no anterior, tirando os buracos. Trilhas com evento travado ou agrupado ficam como estão, para não perder a sincronia.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "FecharEspacosNasTrilhas.cs",
+  "arquivos": [
+    "FecharEspacosNasTrilhas.cs"
+  ],
+  "tags": [
+    "edicao",
+    "ripple"
+  ]
+}

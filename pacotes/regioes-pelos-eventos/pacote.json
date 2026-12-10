@@ -1,0 +1,19 @@
+{
+  "id": "regioes-pelos-eventos",
+  "nome": "Regiões pelos eventos",
+  "descricao": "Cria uma região do tamanho de cada evento selecionado, com o nome do evento. Útil para renderizar ou exportar cada trecho em separado.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "RegioesPelosEventos.cs",
+  "arquivos": [
+    "RegioesPelosEventos.cs"
+  ],
+  "tags": [
+    "regioes",
+    "organizacao"
+  ]
+}

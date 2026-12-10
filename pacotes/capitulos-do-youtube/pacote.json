@@ -1,0 +1,20 @@
+{
+  "id": "capitulos-do-youtube",
+  "nome": "Capítulos do YouTube",
+  "descricao": "Transforma os marcadores na lista de capítulos para a descrição do YouTube (\"00:00 Abertura\"), avisa sobre capítulos com menos de 10 s e grava a lista em <projeto>.capitulos.txt, na pasta do projeto.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "CapitulosDoYoutube.cs",
+  "arquivos": [
+    "CapitulosDoYoutube.cs"
+  ],
+  "tags": [
+    "marcadores",
+    "youtube",
+    "exportacao"
+  ]
+}

@@ -2,6 +2,30 @@
   "versao_formato": 1,
   "pacotes": [
     {
+      "id": "capitulos-do-youtube",
+      "nome": "Capítulos do YouTube",
+      "descricao": "Transforma os marcadores na lista de capítulos para a descrição do YouTube (\"00:00 Abertura\"), avisa sobre capítulos com menos de 10 s e grava a lista em <projeto>.capitulos.txt, na pasta do projeto.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "CapitulosDoYoutube.cs",
+      "arquivos": [
+        {
+          "caminho": "CapitulosDoYoutube.cs",
+          "tamanho": 2686,
+          "sha256": "81408dbc18c7702b123a4eb9b68cb332fc320a8bb4cdd7b9677de8198d12dd63"
+        }
+      ],
+      "tags": [
+        "marcadores",
+        "youtube",
+        "exportacao"
+      ]
+    },
+    {
       "id": "conversor-vegas-para-neoveg",
       "nome": "Conversor VEGAS para Neoveg",
       "descricao": "Script para rodar dentro do VEGAS Pro (8 ou mais novo): grava o projeto aberto como .otio ao lado do .veg, para importar no Neoveg. Converte trilhas, eventos, velocidade, fades, mudo/solo, crossfades, marcadores e formato do projeto; efeitos e envelopes ainda não. Instruções no LEIA-ME.md.",
@@ -37,6 +61,29 @@
       ]
     },
     {
+      "id": "dividir-a-cada-intervalo",
+      "nome": "Dividir a cada intervalo",
+      "descricao": "Corta cada evento selecionado em pedaços de 10 segundos; o último fica com o que sobrar. Eventos travados ficam como estão. O intervalo é uma constante no começo do script.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "DividirACadaIntervalo.cs",
+      "arquivos": [
+        {
+          "caminho": "DividirACadaIntervalo.cs",
+          "tamanho": 1158,
+          "sha256": "c1d68aaeb5e389a7f07c289e2c295fd566357ba83a5e5acb3eb9462bf499ce37"
+        }
+      ],
+      "tags": [
+        "edicao",
+        "cortes"
+      ]
+    },
+    {
       "id": "fades-nos-eventos-selecionados",
       "nome": "Fades nos eventos selecionados",
       "descricao": "Aplica fade de entrada e de saída de meio segundo em todos os eventos selecionados, sem passar da metade de cada evento.",
@@ -57,6 +104,29 @@
       "tags": [
         "fades",
         "edicao"
+      ]
+    },
+    {
+      "id": "fechar-espacos-nas-trilhas",
+      "nome": "Fechar espaços nas trilhas",
+      "descricao": "Nas trilhas selecionadas, puxa cada evento para encostar no anterior, tirando os buracos. Trilhas com evento travado ou agrupado ficam como estão, para não perder a sincronia.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "FecharEspacosNasTrilhas.cs",
+      "arquivos": [
+        {
+          "caminho": "FecharEspacosNasTrilhas.cs",
+          "tamanho": 1764,
+          "sha256": "5d8db7cb89941590c69a4d2eead1105e37f83148f8b41ff38f82c69d76fc635a"
+        }
+      ],
+      "tags": [
+        "edicao",
+        "ripple"
       ]
     },
     {
@@ -83,6 +153,77 @@
       ]
     },
     {
+      "id": "regioes-pelos-eventos",
+      "nome": "Regiões pelos eventos",
+      "descricao": "Cria uma região do tamanho de cada evento selecionado, com o nome do evento. Útil para renderizar ou exportar cada trecho em separado.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "RegioesPelosEventos.cs",
+      "arquivos": [
+        {
+          "caminho": "RegioesPelosEventos.cs",
+          "tamanho": 1043,
+          "sha256": "f7b47ad4e39753060b0954d98206ce1b494bb4ab539a8b3dc6b106ba2c4f4885"
+        }
+      ],
+      "tags": [
+        "regioes",
+        "organizacao"
+      ]
+    },
+    {
+      "id": "renderizar-regioes",
+      "nome": "Renderizar regiões",
+      "descricao": "Renderiza cada região do projeto num arquivo próprio (\"<projeto> - <região>.mp4\") na pasta do projeto. O formato é uma constante no começo do script. Grava arquivos no disco.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "RenderizarRegioes.cs",
+      "arquivos": [
+        {
+          "caminho": "RenderizarRegioes.cs",
+          "tamanho": 2907,
+          "sha256": "0a88cf940b352aa4083273cceb0c11e57b0888520a29b702bc660f1caf0a8106"
+        }
+      ],
+      "tags": [
+        "render",
+        "regioes",
+        "lote"
+      ]
+    },
+    {
+      "id": "renderizar-trilhas-separadas",
+      "nome": "Renderizar trilhas separadas",
+      "descricao": "Renderiza cada trilha de áudio sozinha num .wav próprio na pasta do projeto, para mandar para a mixagem. Com trilhas selecionadas, só elas. Devolve o mudo/solo das trilhas no fim. Grava arquivos no disco.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "RenderizarTrilhasSeparadas.cs",
+      "arquivos": [
+        {
+          "caminho": "RenderizarTrilhasSeparadas.cs",
+          "tamanho": 3826,
+          "sha256": "80b758826de29972e007f633b58f7b1858db0663be8d7a62486e86960c697f66"
+        }
+      ],
+      "tags": [
+        "render",
+        "audio",
+        "lote"
+      ]
+    },
+    {
       "id": "renomear-eventos-pela-trilha",
       "nome": "Renomear eventos pela trilha",
       "descricao": "Renomeia os eventos com o nome da trilha e um número em ordem de tempo. Com eventos selecionados, só eles mudam.",
@@ -103,6 +244,29 @@
       "tags": [
         "eventos",
         "organizacao"
+      ]
+    },
+    {
+      "id": "velocidade-nos-selecionados",
+      "nome": "Velocidade nos selecionados",
+      "descricao": "Muda a velocidade dos eventos selecionados para 2x (ou o valor da constante, de 0.01 a 4) e ajusta o tamanho de cada evento para mostrar o mesmo trecho da mídia.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "VelocidadeNosSelecionados.cs",
+      "arquivos": [
+        {
+          "caminho": "VelocidadeNosSelecionados.cs",
+          "tamanho": 739,
+          "sha256": "2a5f6094d736ea650699cf188ff198a86363d85d583154311a9385da24af125f"
+        }
+      ],
+      "tags": [
+        "velocidade",
+        "edicao"
       ]
     }
   ]

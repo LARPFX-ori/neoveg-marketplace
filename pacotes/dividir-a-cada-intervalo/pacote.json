@@ -1,0 +1,19 @@
+{
+  "id": "dividir-a-cada-intervalo",
+  "nome": "Dividir a cada intervalo",
+  "descricao": "Corta cada evento selecionado em pedaços de 10 segundos; o último fica com o que sobrar. Eventos travados ficam como estão. O intervalo é uma constante no começo do script.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "DividirACadaIntervalo.cs",
+  "arquivos": [
+    "DividirACadaIntervalo.cs"
+  ],
+  "tags": [
+    "edicao",
+    "cortes"
+  ]
+}
