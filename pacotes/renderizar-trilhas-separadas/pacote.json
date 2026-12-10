@@ -1,0 +1,20 @@
+{
+  "id": "renderizar-trilhas-separadas",
+  "nome": "Renderizar trilhas separadas",
+  "descricao": "Renderiza cada trilha de áudio sozinha num .wav próprio na pasta do projeto, para mandar para a mixagem. Com trilhas selecionadas, só elas. Devolve o mudo/solo das trilhas no fim. Grava arquivos no disco.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "RenderizarTrilhasSeparadas.cs",
+  "arquivos": [
+    "RenderizarTrilhasSeparadas.cs"
+  ],
+  "tags": [
+    "render",
+    "audio",
+    "lote"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "velocidade-nos-selecionados",
+  "nome": "Velocidade nos selecionados",
+  "descricao": "Muda a velocidade dos eventos selecionados para 2x (ou o valor da constante, de 0.01 a 4) e ajusta o tamanho de cada evento para mostrar o mesmo trecho da mídia.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "VelocidadeNosSelecionados.cs",
+  "arquivos": [
+    "VelocidadeNosSelecionados.cs"
+  ],
+  "tags": [
+    "velocidade",
+    "edicao"
+  ]
+}
