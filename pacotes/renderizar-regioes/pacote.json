@@ -1,7 +1,7 @@
 {
   "id": "renderizar-regioes",
   "nome": "Renderizar regiões",
-  "descricao": "Renderiza cada região do projeto num arquivo próprio (\"<projeto> - <região>.mp4\") na pasta do projeto. O formato é uma constante no começo do script. Grava arquivos no disco.",
+  "descricao": "Renderiza cada região do projeto num arquivo próprio (\"<projeto> - <região>.mp4\") na pasta do projeto, em um ou vários formatos de uma vez (lista no começo do script). Grava arquivos no disco.",
   "versao": "1.0.0",
   "tipo": "script-cs",
   "autor": "Contribuidores do Neoveg",

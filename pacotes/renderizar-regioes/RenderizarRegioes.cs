@@ -1,6 +1,7 @@
 // Renderizar regiões: renderiza cada região do projeto num arquivo próprio,
-// na pasta do projeto, com o nome "<projeto> - <região>.<extensão>". Usa o
-// primeiro modelo do formato EXTENSAO. Licença: MIT OR Apache-2.0.
+// na pasta do projeto, com o nome "<projeto> - <região>.<extensão>", uma vez
+// para cada formato de FORMATOS (o primeiro modelo de cada um).
+// Licença: MIT OR Apache-2.0.
 
 using System;
 using System.Collections.Generic;
@@ -10,8 +11,8 @@ using ScriptPortal.Vegas;
 
 public class EntryPoint
 {
-    // Altere aqui o formato de saída (a extensão do arquivo: mp4, wav, mov...).
-    const string EXTENSAO = "mp4";
+    // Altere aqui os formatos de saída (a extensão do arquivo: mp4, wav, mov...).
+    static readonly string[] FORMATOS = { "mp4" };
 
     public void FromVegas(Vegas vegas)
     {
@@ -27,11 +28,16 @@ public class EntryPoint
             MessageBox.Show("O projeto não tem regiões. Crie uma região (R) para cada trecho.", titulo);
             return;
         }
-        Renderer formato = vegas.Renderers.FindByFileExtension(EXTENSAO);
-        if (formato == null || formato.Templates.Count == 0)
+        var formatos = new List<Renderer>();
+        foreach (string ext in FORMATOS)
         {
-            MessageBox.Show("Formato ." + EXTENSAO + " não encontrado.", titulo);
-            return;
+            Renderer f = vegas.Renderers.FindByFileExtension(ext);
+            if (f == null || f.Templates.Count == 0)
+            {
+                MessageBox.Show("Formato ." + ext + " não encontrado.", titulo);
+                return;
+            }
+            formatos.Add(f);
         }
 
         string pasta = Path.GetDirectoryName(projeto);
@@ -47,15 +53,18 @@ public class EntryPoint
             // duas regiões com o mesmo nome não gravam no mesmo arquivo
             string arquivo = baseNome + " - " + nome;
             if (!usados.Add(arquivo)) arquivo += " (" + n + ")";
-            var args = new RenderArgs
+            foreach (Renderer formato in formatos)
             {
-                OutputFile = Path.Combine(pasta, arquivo + "." + formato.FileExtension),
-                Start = r.Position,
-                Length = r.Length,
-                RenderTemplate = formato.Templates[0],
-            };
-            if (vegas.Render(args) == RenderStatus.Complete) feitos++;
-            else falhas.Add(nome + ": " + vegas.LastRenderError);
+                var args = new RenderArgs
+                {
+                    OutputFile = Path.Combine(pasta, arquivo + "." + formato.FileExtension),
+                    Start = r.Position,
+                    Length = r.Length,
+                    RenderTemplate = formato.Templates[0],
+                };
+                if (vegas.Render(args) == RenderStatus.Complete) feitos++;
+                else falhas.Add(nome + "." + formato.FileExtension + ": " + vegas.LastRenderError);
+            }
         }
         string resumo = feitos + " arquivo(s) renderizado(s) em " + pasta + ".";
         if (falhas.Count > 0) resumo += "\n\nFalharam:\n" + string.Join("\n", falhas);

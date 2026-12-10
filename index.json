@@ -84,6 +84,30 @@
       ]
     },
     {
+      "id": "exportar-marcadores-csv",
+      "nome": "Exportar marcadores (CSV)",
+      "descricao": "Grava os marcadores e as regiões em <projeto>.marcadores.csv, na pasta do projeto, em ordem de tempo (tipo, início, fim, duração, nome), para abrir numa planilha.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "ExportarMarcadoresCsv.cs",
+      "arquivos": [
+        {
+          "caminho": "ExportarMarcadoresCsv.cs",
+          "tamanho": 2261,
+          "sha256": "97657f576720b0c128cc1f2a997db4344283de4fd7fb0bc9a6c0900b4b96e090"
+        }
+      ],
+      "tags": [
+        "marcadores",
+        "regioes",
+        "exportacao"
+      ]
+    },
+    {
       "id": "fades-nos-eventos-selecionados",
       "nome": "Fades nos eventos selecionados",
       "descricao": "Aplica fade de entrada e de saída de meio segundo em todos os eventos selecionados, sem passar da metade de cada evento.",
@@ -104,29 +128,6 @@
       "tags": [
         "fades",
         "edicao"
-      ]
-    },
-    {
-      "id": "fechar-espacos-nas-trilhas",
-      "nome": "Fechar espaços nas trilhas",
-      "descricao": "Nas trilhas selecionadas, puxa cada evento para encostar no anterior, tirando os buracos. Trilhas com evento travado ou agrupado ficam como estão, para não perder a sincronia.",
-      "versao": "1.0.0",
-      "tipo": "script-cs",
-      "autor": "Contribuidores do Neoveg",
-      "licenca": "MIT OR Apache-2.0",
-      "fonte": "original",
-      "neoveg_min": "0.6.0",
-      "entrada": "FecharEspacosNasTrilhas.cs",
-      "arquivos": [
-        {
-          "caminho": "FecharEspacosNasTrilhas.cs",
-          "tamanho": 1764,
-          "sha256": "5d8db7cb89941590c69a4d2eead1105e37f83148f8b41ff38f82c69d76fc635a"
-        }
-      ],
-      "tags": [
-        "edicao",
-        "ripple"
       ]
     },
     {
@@ -176,9 +177,33 @@
       ]
     },
     {
+      "id": "remover-trilhas-vazias",
+      "nome": "Remover trilhas vazias",
+      "descricao": "Apaga as trilhas de vídeo e de áudio sem nenhum evento, efeito ou envelope. Com trilhas selecionadas, só olha para elas.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "RemoverTrilhasVazias.cs",
+      "arquivos": [
+        {
+          "caminho": "RemoverTrilhasVazias.cs",
+          "tamanho": 837,
+          "sha256": "d56382f45eb3fb3d65b56eb884a6f4358a30758193a541f85139cee382f8b70f"
+        }
+      ],
+      "tags": [
+        "trilhas",
+        "limpeza",
+        "organizacao"
+      ]
+    },
+    {
       "id": "renderizar-regioes",
       "nome": "Renderizar regiões",
-      "descricao": "Renderiza cada região do projeto num arquivo próprio (\"<projeto> - <região>.mp4\") na pasta do projeto. O formato é uma constante no começo do script. Grava arquivos no disco.",
+      "descricao": "Renderiza cada região do projeto num arquivo próprio (\"<projeto> - <região>.mp4\") na pasta do projeto, em um ou vários formatos de uma vez (lista no começo do script). Grava arquivos no disco.",
       "versao": "1.0.0",
       "tipo": "script-cs",
       "autor": "Contribuidores do Neoveg",
@@ -189,8 +214,8 @@
       "arquivos": [
         {
           "caminho": "RenderizarRegioes.cs",
-          "tamanho": 2907,
-          "sha256": "0a88cf940b352aa4083273cceb0c11e57b0888520a29b702bc660f1caf0a8106"
+          "tamanho": 3231,
+          "sha256": "2a488f8127e78dc97fe0123c01ab226b66fe4b11da64b324b5d238ce0e2b46ce"
         }
       ],
       "tags": [

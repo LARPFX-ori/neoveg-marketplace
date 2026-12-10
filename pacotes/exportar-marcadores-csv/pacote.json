@@ -1,0 +1,20 @@
+{
+  "id": "exportar-marcadores-csv",
+  "nome": "Exportar marcadores (CSV)",
+  "descricao": "Grava os marcadores e as regiões em <projeto>.marcadores.csv, na pasta do projeto, em ordem de tempo (tipo, início, fim, duração, nome), para abrir numa planilha.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "ExportarMarcadoresCsv.cs",
+  "arquivos": [
+    "ExportarMarcadoresCsv.cs"
+  ],
+  "tags": [
+    "marcadores",
+    "regioes",
+    "exportacao"
+  ]
+}
