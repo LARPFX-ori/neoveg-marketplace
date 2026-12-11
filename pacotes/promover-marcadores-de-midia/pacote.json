@@ -1,0 +1,23 @@
+{
+  "id": "promover-marcadores-de-midia",
+  "nome": "Promover Marcadores de Mídia para Timeline",
+  "descricao": "Lê marcadores embutidos em chunks WAV (cue/LIST adtl) ou arquivos paralelos (.cue/.txt/.csv) das mídias usadas nos eventos e os promove para marcadores da timeline.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "PromoverMarcadoresDeMidia.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "PromoverMarcadoresDeMidia.cs"
+  ],
+  "tags": [
+    "marcadores",
+    "wav",
+    "cue",
+    "midia",
+    "automacao"
+  ]
+}
