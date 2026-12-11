@@ -1,0 +1,22 @@
+{
+  "id": "timeline-gap-inserter",
+  "nome": "Timeline Gap Inserter",
+  "descricao": "Insere um intervalo vazio de X segundos na posição do cursor empurrando eventos, marcadores, regiões e envelopes à direita.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "TimelineGapInserter.cs"
+  ],
+  "tags": [
+    "espaco",
+    "ripple",
+    "timeline",
+    "cursor"
+  ]
+}

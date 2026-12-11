@@ -1,0 +1,22 @@
+{
+  "id": "gap-closer",
+  "nome": "Gap Closer",
+  "descricao": "Remove todos os espaços vazios entre eventos selecionados ou em toda a timeline, puxando os clipes em sequência.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "GapCloser.cs"
+  ],
+  "tags": [
+    "lacunas",
+    "gaps",
+    "timeline",
+    "edicao"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "silence-cutter",
+  "nome": "Silence Cutter",
+  "descricao": "Analisa o pico RMS/dBFS da faixa de áudio WAV e corta automaticamente trechos de silêncio com margem (padding) configurável.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "SilenceCutter.cs"
+  ],
+  "tags": [
+    "audio",
+    "silencio",
+    "corte",
+    "automacao"
+  ]
+}

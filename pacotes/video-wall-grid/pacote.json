@@ -1,0 +1,22 @@
+{
+  "id": "video-wall-grid",
+  "nome": "Multi-Track Video Wall & Grid",
+  "descricao": "Organiza automaticamente múltiplas faixas de vídeo em grades 2x2, 3x3 ou 4x4 calculando o enquadramento em Pan/Crop.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "VideoWallGrid.cs"
+  ],
+  "tags": [
+    "grade",
+    "video-wall",
+    "composicao",
+    "pan-crop"
+  ]
+}

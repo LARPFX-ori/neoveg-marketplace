@@ -1,0 +1,22 @@
+{
+  "id": "multicam-sync-cut",
+  "nome": "MultiCam Sync & Cut",
+  "descricao": "Alterna cortes entre múltiplas faixas de câmera em intervalos regulares ou nos marcadores da timeline.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "MultiCamSyncCut.cs"
+  ],
+  "tags": [
+    "multicam",
+    "cameras",
+    "corte",
+    "marcadores"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "studio-montage-suite",
+  "nome": "Studio Montage & Quad-Cam Suite",
+  "descricao": "Suíte de estúdio com 3 assistentes: montagem em sequência com crossfade, grade Quad-Cam 2x2 e marcador de lower-third.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "StudioMontageSuite.cs"
+  ],
+  "tags": [
+    "montagem",
+    "quad-cam",
+    "suite",
+    "estudio"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "timeline-wizard-toolbar",
+  "nome": "Timeline Wizard Toolbar",
+  "descricao": "Assistente rápido com 4 utilitários de timeline: fechar lacunas, fades em lote, limpar envelopes e selecionar até o fim.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "TimelineWizardToolbar.cs"
+  ],
+  "tags": [
+    "assistente",
+    "timeline",
+    "utilitarios",
+    "fades"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "legacy-vegas-loader",
+  "nome": "Legacy VEGAS Script Loader",
+  "descricao": "Analisa scripts .cs legados (Sony.Vegas / ScriptPortal.Vegas), adapta o namespace para ScriptPortal.Vegas e salva pronto para o Neoveg.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "LegacyVegasScriptLoader.cs"
+  ],
+  "tags": [
+    "legado",
+    "vegas",
+    "scripts",
+    "migracao"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rule-track-colorizer",
+  "nome": "Rule-Based Track Colorizer",
+  "descricao": "Classifica e padroniza automaticamente os prefixos de organização das faixas conforme palavras-chave (Cam, Voz, SFX, Música).",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "RuleBasedTrackColorizer.cs"
+  ],
+  "tags": [
+    "organizacao",
+    "faixas",
+    "cores",
+    "regras"
+  ]
+}

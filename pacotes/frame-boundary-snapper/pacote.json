@@ -1,0 +1,22 @@
+{
+  "id": "frame-boundary-snapper",
+  "nome": "Frame Boundary Snapper",
+  "descricao": "Varre todos os eventos e cortes da timeline e alinha milimetricamente os que ficaram fora da grade de quadros (sub-frame).",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "FrameBoundarySnapper.cs"
+  ],
+  "tags": [
+    "quadros",
+    "quantizar",
+    "alinhamento",
+    "timeline"
+  ]
+}

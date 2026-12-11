@@ -1,0 +1,23 @@
+{
+  "id": "marker-chapter-exporter",
+  "nome": "Marker & Chapter Exporter",
+  "descricao": "Exporta todos os marcadores (M) e regiões (R) da timeline formatados como capítulos do YouTube (0:00 Intro), CSV ou EDL.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "MarkerChapterExporter.cs"
+  ],
+  "tags": [
+    "marcadores",
+    "capitulos",
+    "youtube",
+    "csv",
+    "edl"
+  ]
+}

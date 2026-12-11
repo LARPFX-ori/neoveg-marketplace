@@ -1,0 +1,22 @@
+{
+  "id": "waveform-audio-sync",
+  "nome": "Waveform Audio Sync",
+  "descricao": "Alinha automaticamente eventos de áudio WAV selecionados com o áudio guia da primeira faixa usando correlação de envelope RMS.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "WaveformAudioSync.cs"
+  ],
+  "tags": [
+    "audio",
+    "sincronizar",
+    "waveform",
+    "multicam"
+  ]
+}

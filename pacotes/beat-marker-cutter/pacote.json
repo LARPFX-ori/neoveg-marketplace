@@ -1,0 +1,22 @@
+{
+  "id": "beat-marker-cutter",
+  "nome": "Beat & Marker Auto-Cutter",
+  "descricao": "Fatia eventos selecionados exatamente nos marcadores (M) da timeline ou em uma grade rítmica de BPM configurável.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "BeatMarkerAutoCutter.cs"
+  ],
+  "tags": [
+    "ritmo",
+    "bpm",
+    "marcadores",
+    "corte"
+  ]
+}

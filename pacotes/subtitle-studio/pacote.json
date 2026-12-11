@@ -1,0 +1,22 @@
+{
+  "id": "subtitle-studio",
+  "nome": "Subtitle Studio (SRT/VTT)",
+  "descricao": "Importa arquivos .srt e .vtt gerando regiões de legenda posicionadas na timeline e exporta legendas editadas de volta.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "SubtitleStudio.cs"
+  ],
+  "tags": [
+    "legendas",
+    "srt",
+    "vtt",
+    "texto"
+  ]
+}
