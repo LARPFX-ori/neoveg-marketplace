@@ -410,6 +410,37 @@
       ]
     },
     {
+      "id": "exportar-legendas-multiplataforma",
+      "nome": "Exportar Legendas (YouTube, DVD Architect, SAMI, QT, RT)",
+      "descricao": "Exporta legendas de Project.CommandMarkers ou Regiões nos formatos clássicos do VEGAS Pro: YouTube (.sbv), DVD Architect (.sub), Windows Media SAMI (.smi), QuickTime (.txt) e RealText (.rt).",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "ExportarLegendasMultiplataforma.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 357,
+          "sha256": "082bc4c20a9f5acb2e0440d277e3b2357114f10207abeabec0747dde9dadf0d7"
+        },
+        {
+          "caminho": "ExportarLegendasMultiplataforma.cs",
+          "tamanho": 9730,
+          "sha256": "13e815dc31c218fb8babadf210680eaea33dcca95c3b3c504d075672a3c18468"
+        }
+      ],
+      "tags": [
+        "legendas",
+        "youtube",
+        "dvd",
+        "sami",
+        "exportacao"
+      ]
+    },
+    {
       "id": "fades-nos-eventos-selecionados",
       "nome": "Fades nos eventos selecionados",
       "descricao": "Aplica fade de entrada e de saída de meio segundo em todos os eventos selecionados, sem passar da metade de cada evento.",
@@ -983,6 +1014,36 @@
       ]
     },
     {
+      "id": "promover-legendas-de-midia",
+      "nome": "Promover Legendas de Mídia para Timeline",
+      "descricao": "Converte arquivos de legenda associados às mídias dos eventos (.srt, .vtt, .sbv) ou regiões da timeline em marcadores de comando CEA-608/Caption editáveis na timeline.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "PromoverLegendasDeMidia.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 290,
+          "sha256": "2b310abd9edfcd2ca0f86c548533c4497d7692bce3219afe77efde1fecac25c8"
+        },
+        {
+          "caminho": "PromoverLegendasDeMidia.cs",
+          "tamanho": 9937,
+          "sha256": "392292387b64feb4330d5903781236044bf15a5778ae305b0afde5c1b60a99f2"
+        }
+      ],
+      "tags": [
+        "legendas",
+        "captions",
+        "marcadores",
+        "automacao"
+      ]
+    },
+    {
       "id": "python-bridge",
       "nome": "Neoveg Python Bridge",
       "descricao": "Permite escolher e executar scripts .py passando o resumo JSON do projeto via variável NEOVEG_PROJECT_JSON.",
@@ -1048,6 +1109,37 @@
       ]
     },
     {
+      "id": "renderizar-sequencia-de-imagens",
+      "nome": "Renderizar Sequência de Imagens",
+      "descricao": "Exporta o projeto inteiro, a seleção de loop ou cada região quadro a quadro como sequência numerada de imagens (PNG, JPEG, TIFF, TGA, BMP, WebP, DPX, EXR).",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "RenderizarSequenciaDeImagens.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 271,
+          "sha256": "08d833927cc1d1aaf79e8c6fa25cd32d1ec15183a73ff451e5d48665f4992f3e"
+        },
+        {
+          "caminho": "RenderizarSequenciaDeImagens.cs",
+          "tamanho": 9868,
+          "sha256": "cdddc9f01e4d3028544022b134cd04360ff3f341056a1d9873036add6a25d3be"
+        }
+      ],
+      "tags": [
+        "render",
+        "imagens",
+        "sequencia",
+        "png",
+        "jpeg"
+      ]
+    },
+    {
       "id": "renomear-eventos-pela-trilha",
       "nome": "Renomear eventos pela trilha",
       "descricao": "Renomeia os eventos com o nome da trilha e um número em ordem de tempo. Com eventos selecionados, só eles mudam.",
@@ -1068,6 +1160,37 @@
       "tags": [
         "eventos",
         "organizacao"
+      ]
+    },
+    {
+      "id": "restaurar-fluxo-faltante",
+      "nome": "Restaurar Fluxo Faltante (Add Missing Stream)",
+      "descricao": "Restaura o fluxo de áudio ou vídeo ausente dos eventos selecionados usando a mesma mídia de origem, preservando posição, duração, offset e agrupamento.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "RestaurarFluxoFaltante.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 297,
+          "sha256": "b25941ee0cf9a98e301016de742391f0f448e82e7e62050304d083ddee90acac"
+        },
+        {
+          "caminho": "RestaurarFluxoFaltante.cs",
+          "tamanho": 5964,
+          "sha256": "3700301f4feff4290acbecedc6c8a7c861964de3651d2f2c3d3151061acd86ee"
+        }
+      ],
+      "tags": [
+        "audio",
+        "video",
+        "grupo",
+        "restaurar",
+        "edicao"
       ]
     },
     {

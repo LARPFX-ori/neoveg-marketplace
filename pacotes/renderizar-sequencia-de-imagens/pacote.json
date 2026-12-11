@@ -1,0 +1,23 @@
+{
+  "id": "renderizar-sequencia-de-imagens",
+  "nome": "Renderizar Sequência de Imagens",
+  "descricao": "Exporta o projeto inteiro, a seleção de loop ou cada região quadro a quadro como sequência numerada de imagens (PNG, JPEG, TIFF, TGA, BMP, WebP, DPX, EXR).",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "RenderizarSequenciaDeImagens.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "RenderizarSequenciaDeImagens.cs"
+  ],
+  "tags": [
+    "render",
+    "imagens",
+    "sequencia",
+    "png",
+    "jpeg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "restaurar-fluxo-faltante",
+  "nome": "Restaurar Fluxo Faltante (Add Missing Stream)",
+  "descricao": "Restaura o fluxo de áudio ou vídeo ausente dos eventos selecionados usando a mesma mídia de origem, preservando posição, duração, offset e agrupamento.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "RestaurarFluxoFaltante.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "RestaurarFluxoFaltante.cs"
+  ],
+  "tags": [
+    "audio",
+    "video",
+    "grupo",
+    "restaurar",
+    "edicao"
+  ]
+}
