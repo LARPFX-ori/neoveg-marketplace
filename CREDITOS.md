@@ -21,4 +21,5 @@ Cada pacote acima também inclui seu próprio arquivo `CREDITOS.md` dentro da pa
 
 ## Demais pacotes oficiais do catálogo
 
+- `neoveg-java` (*Neoveg Java — Java 25 LTS*): extensão oficial de ponte Java 25 LTS escrita do zero pelos **Contribuidores do Neoveg** sob licença `MIT` (usa o OpenJDK / Eclipse Temurin 25 LTS instalado pelo usuário, sem binários empacotados).
 - Os 40 pacotes oficiais de extensões (`pacotes/*`) e os 4 scripts C# iniciais (`conversor-vegas-para-neoveg`, `fades-nos-eventos-selecionados`, `marcadores-a-cada-intervalo`, `renomear-eventos-pela-trilha`) são obras originais dos **Contribuidores do Neoveg**, licenciadas conforme declarado em cada `pacote.json`.

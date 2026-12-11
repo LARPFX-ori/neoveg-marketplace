@@ -847,6 +847,47 @@
       ]
     },
     {
+      "id": "neoveg-java",
+      "nome": "Neoveg Java (Java 25 LTS)",
+      "descricao": "Executa scripts Java (.java direto via JEP 330/458/512 e .jar) no Neoveg usando Java 25 LTS (com fallback automático para JDK 21/17/11+), com SDK bidirecional para ler e editar a timeline com Desfazer/Refazer e gerador de modelo Java 25.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 354,
+          "sha256": "a6968f9e5b159d791a33c546f58aee007bfca25ad70d0337fa15a0271d779927"
+        },
+        {
+          "caminho": "README.md",
+          "tamanho": 2265,
+          "sha256": "7d2810a75544702a41e8f89819d0a09ce2c86aa98d66964339f72dcb0dcdc15e"
+        },
+        {
+          "caminho": "extensao.json",
+          "tamanho": 58,
+          "sha256": "5f2a12b8f88fface529d6ef90285a278ab5b4363ac6705da4f5ec29d397b6de6"
+        },
+        {
+          "caminho": "NeovegJava.cs",
+          "tamanho": 38323,
+          "sha256": "052f23698be8d1f84e8ec61f08ceadd2d71db56c02138fe211d1720ddd3af6c0"
+        }
+      ],
+      "tags": [
+        "java",
+        "java25",
+        "scripts",
+        "sdk",
+        "automacao"
+      ]
+    },
+    {
       "id": "osc-midi-streamdeck",
       "nome": "OSC, MIDI & Stream Deck Bridge",
       "descricao": "Gera o mapa JSON de comandos do Neoveg pronto para importação em perfis do Stream Deck, controladores MIDI e clientes OSC.",
