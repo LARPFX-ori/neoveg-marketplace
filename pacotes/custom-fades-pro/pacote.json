@@ -1,0 +1,22 @@
+{
+  "id": "custom-fades-pro",
+  "nome": "Fades Personalizados (Custom Fades)",
+  "descricao": "Aplica durações independentes de Fade In e Fade Out (em quadros ou milissegundos) nos eventos selecionados de vídeo e/ou áudio, com limite opcional de metade do evento.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "CustomFadesPro.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "CustomFadesPro.cs"
+  ],
+  "tags": [
+    "fades",
+    "edicao",
+    "curvas",
+    "automacao"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "quick-fx-console",
+  "nome": "Paleta Rápida de FX (Quick Console)",
+  "descricao": "Paleta de busca instantânea com favoritos para aplicar efeitos de vídeo e áudio nos eventos ou trilhas selecionadas sem navegar pelos menus.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "CREDITOS.md",
+    "extensao.json",
+    "QuickFxConsole.cs"
+  ],
+  "tags": [
+    "fx",
+    "paleta",
+    "produtividade",
+    "atalho"
+  ]
+}
