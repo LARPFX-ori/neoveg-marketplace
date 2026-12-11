@@ -1,0 +1,23 @@
+{
+  "id": "exportar-legendas-multiplataforma",
+  "nome": "Exportar Legendas (YouTube, DVD Architect, SAMI, QT, RT)",
+  "descricao": "Exporta legendas de Project.CommandMarkers ou Regiões nos formatos clássicos do VEGAS Pro: YouTube (.sbv), DVD Architect (.sub), Windows Media SAMI (.smi), QuickTime (.txt) e RealText (.rt).",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "ExportarLegendasMultiplataforma.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "ExportarLegendasMultiplataforma.cs"
+  ],
+  "tags": [
+    "legendas",
+    "youtube",
+    "dvd",
+    "sami",
+    "exportacao"
+  ]
+}

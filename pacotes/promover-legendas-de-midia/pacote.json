@@ -1,0 +1,22 @@
+{
+  "id": "promover-legendas-de-midia",
+  "nome": "Promover Legendas de Mídia para Timeline",
+  "descricao": "Converte arquivos de legenda associados às mídias dos eventos (.srt, .vtt, .sbv) ou regiões da timeline em marcadores de comando CEA-608/Caption editáveis na timeline.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "PromoverLegendasDeMidia.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "PromoverLegendasDeMidia.cs"
+  ],
+  "tags": [
+    "legendas",
+    "captions",
+    "marcadores",
+    "automacao"
+  ]
+}
