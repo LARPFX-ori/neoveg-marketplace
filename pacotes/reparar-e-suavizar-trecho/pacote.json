@@ -1,0 +1,23 @@
+{
+  "id": "reparar-e-suavizar-trecho",
+  "nome": "Reparar e Suavizar Trecho Indesejado",
+  "descricao": "Remove o trecho delimitado pela seleção de loop (I/O), fecha o espaço em ripple nas trilhas afetadas e aplica sobreposição de crossfade suave na emenda.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "RepararESuavizarTrecho.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "RepararESuavizarTrecho.cs"
+  ],
+  "tags": [
+    "corte",
+    "crossfade",
+    "ripple",
+    "reparo",
+    "edicao"
+  ]
+}

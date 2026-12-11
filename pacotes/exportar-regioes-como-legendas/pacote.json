@@ -1,0 +1,23 @@
+{
+  "id": "exportar-regioes-como-legendas",
+  "nome": "Exportar Regiões como Legendas",
+  "descricao": "Converte todas as regiões nomeadas da timeline diretamente em arquivo de legendas SubRip (.srt), WebVTT (.vtt), YouTube (.sbv) ou DVD Architect (.sub).",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "ExportarRegioesComoLegendas.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "ExportarRegioesComoLegendas.cs"
+  ],
+  "tags": [
+    "regioes",
+    "legendas",
+    "srt",
+    "vtt",
+    "exportacao"
+  ]
+}

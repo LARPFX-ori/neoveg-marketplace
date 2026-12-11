@@ -410,6 +410,36 @@
       ]
     },
     {
+      "id": "exportar-capitulos",
+      "nome": "Exportar Capítulos (YouTube, DVD, FFmpeg, CSV)",
+      "descricao": "Exporta marcadores ou regiões da timeline como lista de capítulos para YouTube, DVD Architect, metadados FFmpeg (FFMETADATA1), CSV ou texto simples.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "ExportarCapitulos.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 297,
+          "sha256": "23df636a1e28461def5d26011ae59ea3c7314b5e9d0ce2797e1bc35c307431e5"
+        },
+        {
+          "caminho": "ExportarCapitulos.cs",
+          "tamanho": 8784,
+          "sha256": "3d9bbac1efd52e1f40f6bfc784583ecd318aeadad423cc027f19d4a279256487"
+        }
+      ],
+      "tags": [
+        "capitulos",
+        "marcadores",
+        "youtube",
+        "exportacao"
+      ]
+    },
+    {
       "id": "exportar-legendas-multiplataforma",
       "nome": "Exportar Legendas (YouTube, DVD Architect, SAMI, QT, RT)",
       "descricao": "Exporta legendas de Project.CommandMarkers ou Regiões nos formatos clássicos do VEGAS Pro: YouTube (.sbv), DVD Architect (.sub), Windows Media SAMI (.smi), QuickTime (.txt) e RealText (.rt).",
@@ -437,6 +467,37 @@
         "youtube",
         "dvd",
         "sami",
+        "exportacao"
+      ]
+    },
+    {
+      "id": "exportar-regioes-como-legendas",
+      "nome": "Exportar Regiões como Legendas",
+      "descricao": "Converte todas as regiões nomeadas da timeline diretamente em arquivo de legendas SubRip (.srt), WebVTT (.vtt), YouTube (.sbv) ou DVD Architect (.sub).",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "ExportarRegioesComoLegendas.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 293,
+          "sha256": "37e80d49deb9879612d010b6f4dc4af20625e2ca2dbd7c8cbf550c0cac823ef5"
+        },
+        {
+          "caminho": "ExportarRegioesComoLegendas.cs",
+          "tamanho": 5424,
+          "sha256": "36fdd3a83ad85f2f6a353b4e667dc48a04b93a2a9c9b35ec43ef28ec9b38c1ca"
+        }
+      ],
+      "tags": [
+        "regioes",
+        "legendas",
+        "srt",
+        "vtt",
         "exportacao"
       ]
     },
@@ -1044,6 +1105,37 @@
       ]
     },
     {
+      "id": "promover-marcadores-de-midia",
+      "nome": "Promover Marcadores de Mídia para Timeline",
+      "descricao": "Lê marcadores embutidos em chunks WAV (cue/LIST adtl) ou arquivos paralelos (.cue/.txt/.csv) das mídias usadas nos eventos e os promove para marcadores da timeline.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "PromoverMarcadoresDeMidia.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 299,
+          "sha256": "aacbc518945eb1539f669972565840b225755fa10db40f0c1dd1e7979186b1ae"
+        },
+        {
+          "caminho": "PromoverMarcadoresDeMidia.cs",
+          "tamanho": 9973,
+          "sha256": "6b81d904021f36618bb88e2e3c3b780d293c27c8c938111446adba9fe82ffff1"
+        }
+      ],
+      "tags": [
+        "marcadores",
+        "wav",
+        "cue",
+        "midia",
+        "automacao"
+      ]
+    },
+    {
       "id": "python-bridge",
       "nome": "Neoveg Python Bridge",
       "descricao": "Permite escolher e executar scripts .py passando o resumo JSON do projeto via variável NEOVEG_PROJECT_JSON.",
@@ -1109,6 +1201,37 @@
       ]
     },
     {
+      "id": "redimensionar-midia-gerada",
+      "nome": "Redimensionar Mídia Gerada para o Projeto",
+      "descricao": "Ajusta o enquadramento Pan/Crop e a proporção de todos os eventos de mídia gerada (títulos, cores sólidas, gradientes) para corresponder à resolução atual do projeto.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "RedimensionarMidiaGerada.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 299,
+          "sha256": "dc481aede9719d717cd20f3682342b0d0b8c453a8b844272a4339c184fad4e8e"
+        },
+        {
+          "caminho": "RedimensionarMidiaGerada.cs",
+          "tamanho": 3019,
+          "sha256": "a80b4708334fb72c1c78295352c4c033ee780c720d312ecc91e8709c53ae8e9d"
+        }
+      ],
+      "tags": [
+        "midia-gerada",
+        "resolucao",
+        "pancrop",
+        "aspecto",
+        "edicao"
+      ]
+    },
+    {
       "id": "renderizar-sequencia-de-imagens",
       "nome": "Renderizar Sequência de Imagens",
       "descricao": "Exporta o projeto inteiro, a seleção de loop ou cada região quadro a quadro como sequência numerada de imagens (PNG, JPEG, TIFF, TGA, BMP, WebP, DPX, EXR).",
@@ -1160,6 +1283,37 @@
       "tags": [
         "eventos",
         "organizacao"
+      ]
+    },
+    {
+      "id": "reparar-e-suavizar-trecho",
+      "nome": "Reparar e Suavizar Trecho Indesejado",
+      "descricao": "Remove o trecho delimitado pela seleção de loop (I/O), fecha o espaço em ripple nas trilhas afetadas e aplica sobreposição de crossfade suave na emenda.",
+      "versao": "1.0.0",
+      "tipo": "script-cs",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT OR Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "RepararESuavizarTrecho.cs",
+      "arquivos": [
+        {
+          "caminho": "CREDITOS.md",
+          "tamanho": 305,
+          "sha256": "28fe7550420b967f3d7cfd7dcbb1d89c31317d969357c34df67834d034364030"
+        },
+        {
+          "caminho": "RepararESuavizarTrecho.cs",
+          "tamanho": 7387,
+          "sha256": "0ff0e4366c428e62eefc4048d7a26fd4332c6148f1484f59703f5007f67d8c96"
+        }
+      ],
+      "tags": [
+        "corte",
+        "crossfade",
+        "ripple",
+        "reparo",
+        "edicao"
       ]
     },
     {

@@ -1,0 +1,22 @@
+{
+  "id": "exportar-capitulos",
+  "nome": "Exportar Capítulos (YouTube, DVD, FFmpeg, CSV)",
+  "descricao": "Exporta marcadores ou regiões da timeline como lista de capítulos para YouTube, DVD Architect, metadados FFmpeg (FFMETADATA1), CSV ou texto simples.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "ExportarCapitulos.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "ExportarCapitulos.cs"
+  ],
+  "tags": [
+    "capitulos",
+    "marcadores",
+    "youtube",
+    "exportacao"
+  ]
+}

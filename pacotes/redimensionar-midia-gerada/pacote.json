@@ -1,0 +1,23 @@
+{
+  "id": "redimensionar-midia-gerada",
+  "nome": "Redimensionar Mídia Gerada para o Projeto",
+  "descricao": "Ajusta o enquadramento Pan/Crop e a proporção de todos os eventos de mídia gerada (títulos, cores sólidas, gradientes) para corresponder à resolução atual do projeto.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "RedimensionarMidiaGerada.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "RedimensionarMidiaGerada.cs"
+  ],
+  "tags": [
+    "midia-gerada",
+    "resolucao",
+    "pancrop",
+    "aspecto",
+    "edicao"
+  ]
+}
