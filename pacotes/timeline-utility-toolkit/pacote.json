@@ -1,0 +1,23 @@
+{
+  "id": "timeline-utility-toolkit",
+  "nome": "Kit de Utilitários de Timeline",
+  "descricao": "Coleção de comandos de produtividade: ordenar eventos por data de criação da mídia, selecionar eventos pela mesma mídia, alinhar ao marcador mais próximo e auditar a timeline.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "CREDITOS.md",
+    "extensao.json",
+    "TimelineUtilityToolkit.cs"
+  ],
+  "tags": [
+    "organizacao",
+    "utilitarios",
+    "timestamp",
+    "marcadores"
+  ]
+}

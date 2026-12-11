@@ -1,0 +1,24 @@
+{
+  "id": "clipboard-reaper-paste",
+  "nome": "Colar Avançado e Interop REAPER",
+  "descricao": "Importa itens e marcadores de blocos RPP (REAPER) ou listas de caminhos de mídia diretamente na posição do cursor, e exporta eventos selecionados como trecho RPP.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "CREDITOS.md",
+    "extensao.json",
+    "ClipboardReaperPaste.cs"
+  ],
+  "tags": [
+    "reaper",
+    "rpp",
+    "colar",
+    "intercambio",
+    "automacao"
+  ]
+}
