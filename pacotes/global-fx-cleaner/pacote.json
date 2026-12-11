@@ -1,0 +1,22 @@
+{
+  "id": "global-fx-cleaner",
+  "nome": "Global FX Cleaner & Toggle",
+  "descricao": "Ignora (bypass), reativa ou remove de uma só vez todos os efeitos de vídeo e áudio nos eventos selecionados ou no projeto.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "GlobalFxCleanerToggle.cs"
+  ],
+  "tags": [
+    "fx",
+    "bypass",
+    "limpeza",
+    "utilitarios"
+  ]
+}

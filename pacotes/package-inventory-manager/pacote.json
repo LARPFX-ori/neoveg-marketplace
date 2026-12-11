@@ -1,0 +1,23 @@
+{
+  "id": "package-inventory-manager",
+  "nome": "Inventário de Extensões e Scripts",
+  "descricao": "Inspeciona extensões e scripts instalados nas pastas locais do Neoveg, valida manifestos extensao.json/pacote.json e exporta relatório de inventário em TXT/JSON.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "CREDITOS.md",
+    "extensao.json",
+    "PackageInventoryManager.cs"
+  ],
+  "tags": [
+    "extensoes",
+    "scripts",
+    "inventario",
+    "gerenciador"
+  ]
+}

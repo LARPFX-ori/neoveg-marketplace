@@ -1,0 +1,25 @@
+{
+  "id": "neoveg-java",
+  "nome": "Neoveg Java (Java 25 LTS)",
+  "descricao": "Executa scripts Java (.java direto via JEP 330/458/512 e .jar) no Neoveg usando Java 25 LTS (com fallback automático para JDK 21/17/11+), com SDK bidirecional para ler e editar a timeline com Desfazer/Refazer e gerador de modelo Java 25.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "CREDITOS.md",
+    "README.md",
+    "extensao.json",
+    "NeovegJava.cs"
+  ],
+  "tags": [
+    "java",
+    "java25",
+    "scripts",
+    "sdk",
+    "automacao"
+  ]
+}

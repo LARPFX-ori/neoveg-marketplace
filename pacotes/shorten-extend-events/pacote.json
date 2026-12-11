@@ -1,0 +1,22 @@
+{
+  "id": "shorten-extend-events",
+  "nome": "Encurtar ou Estender Eventos",
+  "descricao": "Aumenta ou reduz a duração dos eventos selecionados em quadros ou segundos (pelo final ou início), preservando keyframes de FX e com opção de fechar lacunas.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "ShortenExtendEvents.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "ShortenExtendEvents.cs"
+  ],
+  "tags": [
+    "corte",
+    "duracao",
+    "trim",
+    "edicao"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "datamosh-glitch-studio",
+  "nome": "Estúdio Glitch & Datamosh (Sem Binários)",
+  "descricao": "Cria efeitos de Scramble, Stutter, Datamix A/B e micro-cortes nativos na timeline e opcionalmente grava um roteiro TXT de comandos FFmpeg externos para o usuário (nenhum binário LGPL/GPL incluído).",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "DatamoshGlitchStudio.cs",
+  "arquivos": [
+    "CREDITOS.md",
+    "DatamoshGlitchStudio.cs"
+  ],
+  "tags": [
+    "glitch",
+    "datamosh",
+    "ytp",
+    "edicao",
+    "ritmo"
+  ]
+}

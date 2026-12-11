@@ -1,0 +1,22 @@
+{
+  "id": "osc-midi-streamdeck",
+  "nome": "OSC, MIDI & Stream Deck Bridge",
+  "descricao": "Gera o mapa JSON de comandos do Neoveg pronto para importação em perfis do Stream Deck, controladores MIDI e clientes OSC.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "OscMidiStreamDeckBridge.cs"
+  ],
+  "tags": [
+    "osc",
+    "midi",
+    "stream-deck",
+    "integracao"
+  ]
+}

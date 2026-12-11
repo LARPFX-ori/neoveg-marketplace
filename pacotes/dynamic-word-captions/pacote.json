@@ -1,0 +1,22 @@
+{
+  "id": "dynamic-word-captions",
+  "nome": "Dynamic Word Captions",
+  "descricao": "Divide regiões de legenda em marcadores/regiões palavra por palavra sincronizadas para vídeos verticais (Shorts/Reels/TikTok).",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "DynamicWordCaptions.cs"
+  ],
+  "tags": [
+    "legendas",
+    "shorts",
+    "reels",
+    "palavras"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "bulk-title-generator",
+  "nome": "Bulk Title & Lower-Third Generator",
+  "descricao": "Lê um arquivo .txt ou .csv linha por linha e cria regiões e marcadores sequenciais de títulos na timeline.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "BulkTitleGenerator.cs"
+  ],
+  "tags": [
+    "titulos",
+    "lower-third",
+    "lote",
+    "csv"
+  ]
+}

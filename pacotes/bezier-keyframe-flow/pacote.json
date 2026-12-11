@@ -1,0 +1,24 @@
+{
+  "id": "bezier-keyframe-flow",
+  "nome": "Fluxo Bézier de Keyframes",
+  "descricao": "Interpola suavemente keyframes de Pan/Crop e envelopes com curvas cubic-bezier predefinidas (Ease In/Out, Expo, Back) ou personalizadas diretamente na timeline.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "CREDITOS.md",
+    "extensao.json",
+    "BezierKeyframeFlow.cs"
+  ],
+  "tags": [
+    "bezier",
+    "keyframes",
+    "animacao",
+    "pancrop",
+    "curvas"
+  ]
+}

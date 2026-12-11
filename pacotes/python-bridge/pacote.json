@@ -1,0 +1,22 @@
+{
+  "id": "python-bridge",
+  "nome": "Neoveg Python Bridge",
+  "descricao": "Permite escolher e executar scripts .py passando o resumo JSON do projeto via variável NEOVEG_PROJECT_JSON.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "NeovegPythonBridge.cs"
+  ],
+  "tags": [
+    "python",
+    "scripts",
+    "automacao",
+    "integracao"
+  ]
+}

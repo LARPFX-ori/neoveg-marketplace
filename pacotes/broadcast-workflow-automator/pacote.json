@@ -1,0 +1,22 @@
+{
+  "id": "broadcast-workflow-automator",
+  "nome": "Broadcast Workflow Automator",
+  "descricao": "Fluxo automatizado para TV e eventos: quantiza quadros, aplica fades de abertura/encerramento e normaliza o ganho de áudio.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "BroadcastWorkflowAutomator.cs"
+  ],
+  "tags": [
+    "broadcast",
+    "tv",
+    "automacao",
+    "entrega"
+  ]
+}

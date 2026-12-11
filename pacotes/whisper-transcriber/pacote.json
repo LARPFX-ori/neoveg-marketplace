@@ -1,0 +1,22 @@
+{
+  "id": "whisper-transcriber",
+  "nome": "Whisper Transcriber",
+  "descricao": "Executa o Whisper instalado localmente no áudio selecionado e importa o arquivo .srt transcrito diretamente como regiões.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "WhisperTranscriber.cs"
+  ],
+  "tags": [
+    "whisper",
+    "transcricao",
+    "legendas",
+    "audio"
+  ]
+}

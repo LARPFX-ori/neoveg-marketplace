@@ -1,0 +1,22 @@
+{
+  "id": "voice-auto-ducker",
+  "nome": "Voice Auto-Ducker",
+  "descricao": "Gera pontos de envelope de volume automaticamente na faixa de música sempre que há eventos de fala na faixa de narração.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "VoiceAutoDucker.cs"
+  ],
+  "tags": [
+    "ducking",
+    "audio",
+    "envelope",
+    "narracao"
+  ]
+}

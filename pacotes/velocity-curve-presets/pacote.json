@@ -1,0 +1,22 @@
+{
+  "id": "velocity-curve-presets",
+  "nome": "Velocity Curve Presets",
+  "descricao": "Aplica curvas prontas de aceleração e câmera lenta (Ramp Up, Ramp Down, Speed Pulse, Freeze Frame) no envelope de Velocity.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "VelocityCurvePresets.cs"
+  ],
+  "tags": [
+    "velocity",
+    "speed-ramp",
+    "envelope",
+    "camera-lenta"
+  ]
+}

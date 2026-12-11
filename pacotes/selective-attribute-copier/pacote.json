@@ -1,0 +1,22 @@
+{
+  "id": "selective-attribute-copier",
+  "nome": "Selective Attribute Copier",
+  "descricao": "Copia e cola seletivamente apenas Pan/Crop, Video/Audio FX, Fades ou taxa de reprodução do primeiro evento selecionado para os demais.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "SelectiveAttributeCopier.cs"
+  ],
+  "tags": [
+    "atributos",
+    "fx",
+    "pan-crop",
+    "fades"
+  ]
+}

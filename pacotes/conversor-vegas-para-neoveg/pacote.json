@@ -1,0 +1,23 @@
+{
+  "id": "conversor-vegas-para-neoveg",
+  "nome": "Conversor VEGAS para Neoveg",
+  "descricao": "Script para rodar dentro do VEGAS Pro (8 ou mais novo): grava o projeto aberto como .otio ao lado do .veg, para importar no Neoveg. Converte trilhas, eventos, velocidade, fades, mudo/solo, crossfades, marcadores e formato do projeto; efeitos e envelopes ainda não. Instruções no LEIA-ME.md.",
+  "versao": "1.0.0",
+  "tipo": "script-cs",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT OR Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.5.0",
+  "entrada": "ConversorVegasParaNeoveg.cs",
+  "arquivos": [
+    "ConversorVegasParaNeoveg.cs",
+    "ConversorVegasParaNeoveg_Vegas13.cs",
+    "LEIA-ME.md"
+  ],
+  "tags": [
+    "vegas",
+    "conversao",
+    "importacao",
+    "otio"
+  ]
+}
