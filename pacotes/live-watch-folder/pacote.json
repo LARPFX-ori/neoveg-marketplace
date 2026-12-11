@@ -1,0 +1,22 @@
+{
+  "id": "live-watch-folder",
+  "nome": "Live Watch-Folder Ingest",
+  "descricao": "Varre uma pasta escolhida (ex.: gravações OBS) e importa automaticamente novos arquivos de mídia ainda ausentes no projeto.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "LiveWatchFolderIngest.cs"
+  ],
+  "tags": [
+    "pasta-monitorada",
+    "obs",
+    "importar",
+    "midia"
+  ]
+}

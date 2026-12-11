@@ -1,0 +1,22 @@
+{
+  "id": "individual-clip-exporter",
+  "nome": "Individual Clip Exporter",
+  "descricao": "Renderiza cada evento selecionado na timeline como um arquivo de vídeo separado nomeado pelo clipe.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "IndividualClipExporter.cs"
+  ],
+  "tags": [
+    "exportar",
+    "clipes",
+    "lote",
+    "render"
+  ]
+}

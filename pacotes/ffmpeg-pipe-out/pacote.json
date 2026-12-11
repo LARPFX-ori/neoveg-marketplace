@@ -1,0 +1,22 @@
+{
+  "id": "ffmpeg-pipe-out",
+  "nome": "FFmpeg Direct Pipe Out",
+  "descricao": "Exporta a seleção ou o projeto para pós-processamento automático por um comando FFmpeg externo configurável.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "FfmpegPipeOut.cs"
+  ],
+  "tags": [
+    "ffmpeg",
+    "render",
+    "exportar",
+    "cli"
+  ]
+}

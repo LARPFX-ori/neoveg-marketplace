@@ -1,0 +1,22 @@
+{
+  "id": "marker-region-converter",
+  "nome": "Marker & Region Converter",
+  "descricao": "Converte marcadores pontuais (M) em regiões contínuas (R) até o próximo marcador, e converte regiões de volta em marcadores.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "MarkerRegionConverter.cs"
+  ],
+  "tags": [
+    "marcadores",
+    "regioes",
+    "converter",
+    "timeline"
+  ]
+}

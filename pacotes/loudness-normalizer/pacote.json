@@ -1,0 +1,22 @@
+{
+  "id": "loudness-normalizer",
+  "nome": "Broadcast & Web Loudness",
+  "descricao": "Ajusta o envelope de volume das faixas de áudio selecionadas para níveis alvo de entrega (-14 LUFS Web ou -23 LUFS TV).",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "BroadcastWebLoudness.cs"
+  ],
+  "tags": [
+    "loudness",
+    "lufs",
+    "audio",
+    "broadcast"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "discord-rich-presence",
+  "nome": "Discord Rich Presence",
+  "descricao": "Exporta e atualiza o status de sessão do projeto aberto (.neoveg, duração e faixas) para integração com Discord Rich Presence.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "DiscordRichPresence.cs"
+  ],
+  "tags": [
+    "discord",
+    "rich-presence",
+    "status",
+    "integracao"
+  ]
+}

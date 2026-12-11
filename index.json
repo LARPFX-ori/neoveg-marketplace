@@ -2,6 +2,156 @@
   "versao_formato": 1,
   "pacotes": [
     {
+      "id": "batch-renderer",
+      "nome": "Batch Region & Track Renderer",
+      "descricao": "Renderiza em lote todas as regiões da timeline no formato escolhido numa única operação.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 67,
+          "sha256": "1c68649321f7a3658343b608add2518fe2841dc6e39745ec3318f898891ebb52"
+        },
+        {
+          "caminho": "BatchRegionRenderer.cs",
+          "tamanho": 2789,
+          "sha256": "8b19c756ff2f58bc07838cbef7a4b994b86e8a478562e585ad10274402c92ab2"
+        }
+      ],
+      "tags": [
+        "render",
+        "lote",
+        "regioes",
+        "exportar"
+      ]
+    },
+    {
+      "id": "beat-marker-cutter",
+      "nome": "Beat & Marker Auto-Cutter",
+      "descricao": "Fatia eventos selecionados exatamente nos marcadores (M) da timeline ou em uma grade rítmica de BPM configurável.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 68,
+          "sha256": "b991c913ccfddc955e7f1d4ea73fad18971bba24d48419d7f876597df15875b6"
+        },
+        {
+          "caminho": "BeatMarkerAutoCutter.cs",
+          "tamanho": 3682,
+          "sha256": "1e3211387b49e7fbff5d69eeed388c408bbf360766ceb8805fc7292ace99f64d"
+        }
+      ],
+      "tags": [
+        "ritmo",
+        "bpm",
+        "marcadores",
+        "corte"
+      ]
+    },
+    {
+      "id": "broadcast-workflow-automator",
+      "nome": "Broadcast Workflow Automator",
+      "descricao": "Fluxo automatizado para TV e eventos: quantiza quadros, aplica fades de abertura/encerramento e normaliza o ganho de áudio.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 74,
+          "sha256": "6b560eceb60a1aaa552f6b2a43253b4501132a9099d8a4d5928616e606b0f917"
+        },
+        {
+          "caminho": "BroadcastWorkflowAutomator.cs",
+          "tamanho": 2494,
+          "sha256": "627e36a61e955890a89bfb7cbf8fb1d20c929268b3b76d3786a5c4c9f6f90e65"
+        }
+      ],
+      "tags": [
+        "broadcast",
+        "tv",
+        "automacao",
+        "entrega"
+      ]
+    },
+    {
+      "id": "bulk-title-generator",
+      "nome": "Bulk Title & Lower-Third Generator",
+      "descricao": "Lê um arquivo .txt ou .csv linha por linha e cria regiões e marcadores sequenciais de títulos na timeline.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 66,
+          "sha256": "92017cd3927fd5159fe159955ce6d3245fdf8e58b750aa8fd35eb5e58582d351"
+        },
+        {
+          "caminho": "BulkTitleGenerator.cs",
+          "tamanho": 1918,
+          "sha256": "f1e8e0420509d54f48a77400c68d5a99a328a821ea3931e22a3c5c05745b818a"
+        }
+      ],
+      "tags": [
+        "titulos",
+        "lower-third",
+        "lote",
+        "csv"
+      ]
+    },
+    {
+      "id": "client-review-timecode",
+      "nome": "Client Review Timecode",
+      "descricao": "Aplica ou remove sobreposição de Timecode nos clipes de vídeo da timeline para revisão e aprovação de clientes.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 68,
+          "sha256": "8bbb21d8983eb06dd380aa57a8838c0d2c1f68c02863f13d1ad7c20ae295f05b"
+        },
+        {
+          "caminho": "ClientReviewTimecode.cs",
+          "tamanho": 2555,
+          "sha256": "67b928eb5425fc1c109255afbc32beadd4314dfb6bd2a8440c067228af866134"
+        }
+      ],
+      "tags": [
+        "timecode",
+        "revisao",
+        "cliente",
+        "fx"
+      ]
+    },
+    {
       "id": "conversor-vegas-para-neoveg",
       "nome": "Conversor VEGAS para Neoveg",
       "descricao": "Script para rodar dentro do VEGAS Pro (8 ou mais novo): grava o projeto aberto como .otio ao lado do .veg, para importar no Neoveg. Converte trilhas, eventos, velocidade, fades, mudo/solo, crossfades, marcadores e formato do projeto; efeitos e envelopes ainda não. Instruções no LEIA-ME.md.",
@@ -37,6 +187,96 @@
       ]
     },
     {
+      "id": "discord-rich-presence",
+      "nome": "Discord Rich Presence",
+      "descricao": "Exporta e atualiza o status de sessão do projeto aberto (.neoveg, duração e faixas) para integração com Discord Rich Presence.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 67,
+          "sha256": "003de5603c76cc82237209df571e0f1a2f7254670fe9112a1aafb5da3d8a8892"
+        },
+        {
+          "caminho": "DiscordRichPresence.cs",
+          "tamanho": 1638,
+          "sha256": "6016e4ac97f314eedc685c4b1662f5974b73c964f6fcefc8a8b59b7cf162faea"
+        }
+      ],
+      "tags": [
+        "discord",
+        "rich-presence",
+        "status",
+        "integracao"
+      ]
+    },
+    {
+      "id": "dual-mono-splitter",
+      "nome": "Dual-Mono Channel Splitter",
+      "descricao": "Duplica eventos de áudio estéreo em duas faixas mono pareadas e agrupadas (Canal Esquerdo isolado e Canal Direito isolado).",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 64,
+          "sha256": "6cc70dec36c9e14b777143eccc779acc2529ea03d978a1aab0066f0bd90b4e59"
+        },
+        {
+          "caminho": "DualMonoSplitter.cs",
+          "tamanho": 2770,
+          "sha256": "e0f71dc43aba5bedb343e6455c0015e12554228e9849d5f26f8b176f3c141987"
+        }
+      ],
+      "tags": [
+        "audio",
+        "estereo",
+        "mono",
+        "canais"
+      ]
+    },
+    {
+      "id": "dynamic-word-captions",
+      "nome": "Dynamic Word Captions",
+      "descricao": "Divide regiões de legenda em marcadores/regiões palavra por palavra sincronizadas para vídeos verticais (Shorts/Reels/TikTok).",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 67,
+          "sha256": "d60391eab49dee4bec9b1dc013ae337360bd86ec119bd522163161b460be69f9"
+        },
+        {
+          "caminho": "DynamicWordCaptions.cs",
+          "tamanho": 2207,
+          "sha256": "fd14a1cf3750f4ca446097fd9d0924e5bdf3906ef7ede347f60b4d0d0bcf705e"
+        }
+      ],
+      "tags": [
+        "legendas",
+        "shorts",
+        "reels",
+        "palavras"
+      ]
+    },
+    {
       "id": "fades-nos-eventos-selecionados",
       "nome": "Fades nos eventos selecionados",
       "descricao": "Aplica fade de entrada e de saída de meio segundo em todos os eventos selecionados, sem passar da metade de cada evento.",
@@ -57,6 +297,306 @@
       "tags": [
         "fades",
         "edicao"
+      ]
+    },
+    {
+      "id": "ffmpeg-pipe-out",
+      "nome": "FFmpeg Direct Pipe Out",
+      "descricao": "Exporta a seleção ou o projeto para pós-processamento automático por um comando FFmpeg externo configurável.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 61,
+          "sha256": "b00da0de2dcf367b50f8af73f482a05581cce417ddff2aa3e6c5c26fa5aa836d"
+        },
+        {
+          "caminho": "FfmpegPipeOut.cs",
+          "tamanho": 3818,
+          "sha256": "e08ac5ac4f097f412c08411bc1a6e53410185d14c8d96268e144a94d286212bd"
+        }
+      ],
+      "tags": [
+        "ffmpeg",
+        "render",
+        "exportar",
+        "cli"
+      ]
+    },
+    {
+      "id": "ffmpeg-proxy-manager",
+      "nome": "FFmpeg Proxy Manager",
+      "descricao": "Gera proxies leves em lote usando o FFmpeg instalado no sistema e alterna instantaneamente entre proxy e original.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 66,
+          "sha256": "558edeb52541bb58a6f5f108f1cef76c5b5f5b30e6d797140c1a7de8ac414549"
+        },
+        {
+          "caminho": "FfmpegProxyManager.cs",
+          "tamanho": 2864,
+          "sha256": "c56591eecd60f363b2793dde8ff4ae1c4630f2e6b4d16601d166fa90e97bd67b"
+        }
+      ],
+      "tags": [
+        "proxy",
+        "ffmpeg",
+        "desempenho",
+        "midia"
+      ]
+    },
+    {
+      "id": "frame-boundary-snapper",
+      "nome": "Frame Boundary Snapper",
+      "descricao": "Varre todos os eventos e cortes da timeline e alinha milimetricamente os que ficaram fora da grade de quadros (sub-frame).",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 68,
+          "sha256": "0bfc10fdf63163debe66bf7224cadb31b5a98257b12615c4dc07feb4466501dd"
+        },
+        {
+          "caminho": "FrameBoundarySnapper.cs",
+          "tamanho": 2531,
+          "sha256": "291aaf8f2ea6b7daa1dc3da72b31f04458f6f7ab3140db358fd2398a479d8698"
+        }
+      ],
+      "tags": [
+        "quadros",
+        "quantizar",
+        "alinhamento",
+        "timeline"
+      ]
+    },
+    {
+      "id": "gap-closer",
+      "nome": "Gap Closer",
+      "descricao": "Remove todos os espaços vazios entre eventos selecionados ou em toda a timeline, puxando os clipes em sequência.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 57,
+          "sha256": "fd81221f00083348d304613e5b73261bfc03178e509c3503275df774444dc855"
+        },
+        {
+          "caminho": "GapCloser.cs",
+          "tamanho": 1829,
+          "sha256": "7f6721f469e2d004d4b3714396924c2bd922322361d91a07d891d249e6d3275e"
+        }
+      ],
+      "tags": [
+        "lacunas",
+        "gaps",
+        "timeline",
+        "edicao"
+      ]
+    },
+    {
+      "id": "global-fx-cleaner",
+      "nome": "Global FX Cleaner & Toggle",
+      "descricao": "Ignora (bypass), reativa ou remove de uma só vez todos os efeitos de vídeo e áudio nos eventos selecionados ou no projeto.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 69,
+          "sha256": "ee2e3f6a215e0161614a2ad9ce19044f49f2fef6ca6af61b775910e2b5ae418b"
+        },
+        {
+          "caminho": "GlobalFxCleanerToggle.cs",
+          "tamanho": 3210,
+          "sha256": "193ed30b5ce50897a38d869fad64229b61a62cee0e71766ae78b69aa123dbca7"
+        }
+      ],
+      "tags": [
+        "fx",
+        "bypass",
+        "limpeza",
+        "utilitarios"
+      ]
+    },
+    {
+      "id": "individual-clip-exporter",
+      "nome": "Individual Clip Exporter",
+      "descricao": "Renderiza cada evento selecionado na timeline como um arquivo de vídeo separado nomeado pelo clipe.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 70,
+          "sha256": "3c21dd7f7411ab3bd61eeef8c82092f789675676e6c9147f5f39a1fa8f141422"
+        },
+        {
+          "caminho": "IndividualClipExporter.cs",
+          "tamanho": 2783,
+          "sha256": "e0e6ce55b6169af602917c4fd733d305c1cb45d959f156e024a43b9b4dd26d50"
+        }
+      ],
+      "tags": [
+        "exportar",
+        "clipes",
+        "lote",
+        "render"
+      ]
+    },
+    {
+      "id": "keyframe-shake-impulse",
+      "nome": "Keyframe Shake & Impulse",
+      "descricao": "Gera quadros-chave procedurais de vibração de câmera, zoom de impacto e rotação no Pan/Crop dos eventos de vídeo selecionados.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 68,
+          "sha256": "56434f1854d9d425085d996b96f40595fbacaf2142586be2c0fbf7598a5997dc"
+        },
+        {
+          "caminho": "KeyframeShakeImpulse.cs",
+          "tamanho": 3982,
+          "sha256": "9680e649d391b918cf90de6a638194c09ee74d4a81d936ec85de54218cc9e855"
+        }
+      ],
+      "tags": [
+        "shake",
+        "keyframes",
+        "pan-crop",
+        "animacao"
+      ]
+    },
+    {
+      "id": "legacy-vegas-loader",
+      "nome": "Legacy VEGAS Script Loader",
+      "descricao": "Analisa scripts .cs legados (Sony.Vegas / ScriptPortal.Vegas), adapta o namespace para ScriptPortal.Vegas e salva pronto para o Neoveg.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 71,
+          "sha256": "f254ebfda19b0ee9dbe98f72e03755c0f3eacaf086b1fbaaf7e550ac6b4b8087"
+        },
+        {
+          "caminho": "LegacyVegasScriptLoader.cs",
+          "tamanho": 1837,
+          "sha256": "55a3ba48357fcfae8c2719cb3d6e9a6dac845aa7d1329af6e1a85412a25edfa3"
+        }
+      ],
+      "tags": [
+        "legado",
+        "vegas",
+        "scripts",
+        "migracao"
+      ]
+    },
+    {
+      "id": "live-watch-folder",
+      "nome": "Live Watch-Folder Ingest",
+      "descricao": "Varre uma pasta escolhida (ex.: gravações OBS) e importa automaticamente novos arquivos de mídia ainda ausentes no projeto.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 69,
+          "sha256": "ccc6d7bb64ba8b2fc90a8e4ff97f1c9738ba61bb4ec027136708b295e4dfd84f"
+        },
+        {
+          "caminho": "LiveWatchFolderIngest.cs",
+          "tamanho": 1800,
+          "sha256": "aa7a7e3a55302bb49034361162a0a2a63424b52cd2e66e8da77ae9c6c2f068f9"
+        }
+      ],
+      "tags": [
+        "pasta-monitorada",
+        "obs",
+        "importar",
+        "midia"
+      ]
+    },
+    {
+      "id": "loudness-normalizer",
+      "nome": "Broadcast & Web Loudness",
+      "descricao": "Ajusta o envelope de volume das faixas de áudio selecionadas para níveis alvo de entrega (-14 LUFS Web ou -23 LUFS TV).",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 68,
+          "sha256": "38889847c8dfb9543f8b4e9e851d2820563ca6cac141e9bc4e80c0738f8c5a82"
+        },
+        {
+          "caminho": "BroadcastWebLoudness.cs",
+          "tamanho": 2724,
+          "sha256": "cd8a87171683650539f6f1dd6eacc2113c64441b03bc3e8ffbeb3bc12de2994e"
+        }
+      ],
+      "tags": [
+        "loudness",
+        "lufs",
+        "audio",
+        "broadcast"
       ]
     },
     {
@@ -83,6 +623,187 @@
       ]
     },
     {
+      "id": "marker-chapter-exporter",
+      "nome": "Marker & Chapter Exporter",
+      "descricao": "Exporta todos os marcadores (M) e regiões (R) da timeline formatados como capítulos do YouTube (0:00 Intro), CSV ou EDL.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 69,
+          "sha256": "2b5bdb62f1e71df51bad73d607c824adfd8f6200cf6d2d8f86022c12ac0d6a3f"
+        },
+        {
+          "caminho": "MarkerChapterExporter.cs",
+          "tamanho": 5598,
+          "sha256": "dfe7ba5fdfce9964743c4578f5e4b8d468b6f2e343d56c3b6119d760e3751907"
+        }
+      ],
+      "tags": [
+        "marcadores",
+        "capitulos",
+        "youtube",
+        "csv",
+        "edl"
+      ]
+    },
+    {
+      "id": "marker-region-converter",
+      "nome": "Marker & Region Converter",
+      "descricao": "Converte marcadores pontuais (M) em regiões contínuas (R) até o próximo marcador, e converte regiões de volta em marcadores.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 69,
+          "sha256": "38fbec45ab1a8c5d8e6bc9fd15dffdb366fefa2157113a1456c14177d75da0da"
+        },
+        {
+          "caminho": "MarkerRegionConverter.cs",
+          "tamanho": 2542,
+          "sha256": "6ff119fd34f39fc7f37c744f7bceb6db9dba38e129566e205df355c390b2d018"
+        }
+      ],
+      "tags": [
+        "marcadores",
+        "regioes",
+        "converter",
+        "timeline"
+      ]
+    },
+    {
+      "id": "multicam-sync-cut",
+      "nome": "MultiCam Sync & Cut",
+      "descricao": "Alterna cortes entre múltiplas faixas de câmera em intervalos regulares ou nos marcadores da timeline.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 63,
+          "sha256": "42efbce8f53b59b711922f4e1932eb74e9d4d48c133a0d474be936fd8a8eb1fe"
+        },
+        {
+          "caminho": "MultiCamSyncCut.cs",
+          "tamanho": 4512,
+          "sha256": "cbe6ceee61a5b50efc3a95c0226bf8c3692c5fe1f3352c1c21187d5b10a9bfe2"
+        }
+      ],
+      "tags": [
+        "multicam",
+        "cameras",
+        "corte",
+        "marcadores"
+      ]
+    },
+    {
+      "id": "osc-midi-streamdeck",
+      "nome": "OSC, MIDI & Stream Deck Bridge",
+      "descricao": "Gera o mapa JSON de comandos do Neoveg pronto para importação em perfis do Stream Deck, controladores MIDI e clientes OSC.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 71,
+          "sha256": "8ad3924b8f1310920e25725da7d51ab74eace57aee683d1aceea3bbd3ff06e6f"
+        },
+        {
+          "caminho": "OscMidiStreamDeckBridge.cs",
+          "tamanho": 2360,
+          "sha256": "189cca1c519822093e9dda1b8a08506327b9a25b3bf075fd6f5b5f8162213c9b"
+        }
+      ],
+      "tags": [
+        "osc",
+        "midi",
+        "stream-deck",
+        "integracao"
+      ]
+    },
+    {
+      "id": "project-archiver",
+      "nome": "Project Collector & Zip",
+      "descricao": "Copia todas as mídias utilizadas na timeline para uma pasta organizada de arquivamento junto com um manifesto do projeto.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 67,
+          "sha256": "0213471d3e10d1c3d23c95a3219f612b66f65b6cb399acc143c429c8b066708c"
+        },
+        {
+          "caminho": "ProjectCollectorZip.cs",
+          "tamanho": 2371,
+          "sha256": "977b1d732894fcfc44c524d6ac20f07df5311d71c045a5f1056771f7f7f28cd6"
+        }
+      ],
+      "tags": [
+        "arquivar",
+        "backup",
+        "midia",
+        "projeto"
+      ]
+    },
+    {
+      "id": "python-bridge",
+      "nome": "Neoveg Python Bridge",
+      "descricao": "Permite escolher e executar scripts .py passando o resumo JSON do projeto via variável NEOVEG_PROJECT_JSON.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 66,
+          "sha256": "0fc5629d8d300d818c634e17b46a81794862ff4883881e43ea8acb0f49f94fea"
+        },
+        {
+          "caminho": "NeovegPythonBridge.cs",
+          "tamanho": 2976,
+          "sha256": "6b7cc456c33cda6d9287055903969fc4daa2ffd0b27e5385cee3cdf4d69a8724"
+        }
+      ],
+      "tags": [
+        "python",
+        "scripts",
+        "automacao",
+        "integracao"
+      ]
+    },
+    {
       "id": "renomear-eventos-pela-trilha",
       "nome": "Renomear eventos pela trilha",
       "descricao": "Renomeia os eventos com o nome da trilha e um número em ordem de tempo. Com eventos selecionados, só eles mudam.",
@@ -103,6 +824,484 @@
       "tags": [
         "eventos",
         "organizacao"
+      ]
+    },
+    {
+      "id": "rightward-selector",
+      "nome": "Rightward Selector",
+      "descricao": "Seleciona todos os eventos à direita da posição atual do cursor de reprodução (playhead) em todas as faixas.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 65,
+          "sha256": "4d158898a672f92e71336c8d36e1cba5c053606c99676bf3f8ddece07e17539c"
+        },
+        {
+          "caminho": "RightwardSelector.cs",
+          "tamanho": 1586,
+          "sha256": "6a49e6f474b7af532a6dff9645b4eeff47525dfc908cce0bc38ac3f313b3a024"
+        }
+      ],
+      "tags": [
+        "selecao",
+        "cursor",
+        "timeline"
+      ]
+    },
+    {
+      "id": "roundtrip-exchange-sanitizer",
+      "nome": "Roundtrip Exchange Sanitizer",
+      "descricao": "Prepara projetos para exportação EDL/FCPXML/OTIO quantizando cortes, removendo faixas vazias e verificando mídias offline.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 74,
+          "sha256": "f2060e6b24eaa8cda97f0532ba05ff0ffc57aebd0cd4f7923f7fa0e83614b9ed"
+        },
+        {
+          "caminho": "RoundtripExchangeSanitizer.cs",
+          "tamanho": 2386,
+          "sha256": "50649922a66a817fbfc1681e1745f31baf01f37adb263538b8a120688e8a66b5"
+        }
+      ],
+      "tags": [
+        "edl",
+        "fcpxml",
+        "otio",
+        "intercambio"
+      ]
+    },
+    {
+      "id": "rule-track-colorizer",
+      "nome": "Rule-Based Track Colorizer",
+      "descricao": "Classifica e padroniza automaticamente os prefixos de organização das faixas conforme palavras-chave (Cam, Voz, SFX, Música).",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 71,
+          "sha256": "56fef5fa0f01db208612adf88402a53a55bf8965ebf5d22901b09d9ffecb9bcd"
+        },
+        {
+          "caminho": "RuleBasedTrackColorizer.cs",
+          "tamanho": 1982,
+          "sha256": "84afca75eff767a65309a949a3323c66548fceb2d2be55e2be2312552aa204db"
+        }
+      ],
+      "tags": [
+        "organizacao",
+        "faixas",
+        "cores",
+        "regras"
+      ]
+    },
+    {
+      "id": "selective-attribute-copier",
+      "nome": "Selective Attribute Copier",
+      "descricao": "Copia e cola seletivamente apenas Pan/Crop, Video/Audio FX, Fades ou taxa de reprodução do primeiro evento selecionado para os demais.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 72,
+          "sha256": "f6a22d43ee8af633959518874f6fc69f399189308485d3bbf4a6e36c0aa57bee"
+        },
+        {
+          "caminho": "SelectiveAttributeCopier.cs",
+          "tamanho": 3766,
+          "sha256": "69e7cfe24b5796db94feca789d97a5dcb1f9b0df6b667c0cf53969cd532452cf"
+        }
+      ],
+      "tags": [
+        "atributos",
+        "fx",
+        "pan-crop",
+        "fades"
+      ]
+    },
+    {
+      "id": "silence-cutter",
+      "nome": "Silence Cutter",
+      "descricao": "Analisa o pico RMS/dBFS da faixa de áudio WAV e corta automaticamente trechos de silêncio com margem (padding) configurável.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 61,
+          "sha256": "7db44b52f8f6bc3e3516213c0b4df33c244d541389bc6289bcd49a95ba647344"
+        },
+        {
+          "caminho": "SilenceCutter.cs",
+          "tamanho": 9964,
+          "sha256": "641ce7c74c018e4a4004fb44977c8fd900c17cefe9b4c52971c5d5684da0a036"
+        }
+      ],
+      "tags": [
+        "audio",
+        "silencio",
+        "corte",
+        "automacao"
+      ]
+    },
+    {
+      "id": "smart-media-relinker",
+      "nome": "Smart Media Relinker",
+      "descricao": "Localiza e reconecta automaticamente arquivos de mídia offline em subpastas sem precisar apontar um por um.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 66,
+          "sha256": "0eb4b7463aca0167a691f50f1a3902029396106b4098845254b0b4bab5b41b7e"
+        },
+        {
+          "caminho": "SmartMediaRelinker.cs",
+          "tamanho": 2392,
+          "sha256": "5b33b9527e9b3fe214bc63740ae0f90c72b2dbf237fd442213860d4438740927"
+        }
+      ],
+      "tags": [
+        "midia",
+        "offline",
+        "relink",
+        "arquivos"
+      ]
+    },
+    {
+      "id": "studio-montage-suite",
+      "nome": "Studio Montage & Quad-Cam Suite",
+      "descricao": "Suíte de estúdio com 3 assistentes: montagem em sequência com crossfade, grade Quad-Cam 2x2 e marcador de lower-third.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 66,
+          "sha256": "0b18a1d57eb854ca1f1f8c1606f3a093579237a45972a9d411196bb5f43b05f9"
+        },
+        {
+          "caminho": "StudioMontageSuite.cs",
+          "tamanho": 3894,
+          "sha256": "742b3722a891fad09fc9faf4e2922a954009da13e9f712f07c0e30c995a806e5"
+        }
+      ],
+      "tags": [
+        "montagem",
+        "quad-cam",
+        "suite",
+        "estudio"
+      ]
+    },
+    {
+      "id": "subtitle-studio",
+      "nome": "Subtitle Studio (SRT/VTT)",
+      "descricao": "Importa arquivos .srt e .vtt gerando regiões de legenda posicionadas na timeline e exporta legendas editadas de volta.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 62,
+          "sha256": "3fa3e673731b65635c68d006e9f3a2d55d1a42fe212e1b7fc86041e1e9c9304f"
+        },
+        {
+          "caminho": "SubtitleStudio.cs",
+          "tamanho": 5142,
+          "sha256": "16120a364346bab9adedabeac03c53a557dd8a8e9e16fdfda9aebb0299d88194"
+        }
+      ],
+      "tags": [
+        "legendas",
+        "srt",
+        "vtt",
+        "texto"
+      ]
+    },
+    {
+      "id": "timeline-gap-inserter",
+      "nome": "Timeline Gap Inserter",
+      "descricao": "Insere um intervalo vazio de X segundos na posição do cursor empurrando eventos, marcadores, regiões e envelopes à direita.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 67,
+          "sha256": "278e887c469c20146769c2c1960683ee404e0d9eef2208740cc0743249181f92"
+        },
+        {
+          "caminho": "TimelineGapInserter.cs",
+          "tamanho": 3109,
+          "sha256": "ddb1be3a55b4b827dc289fbfd209db0a0037edcb214aade62baf4f2297ab7c35"
+        }
+      ],
+      "tags": [
+        "espaco",
+        "ripple",
+        "timeline",
+        "cursor"
+      ]
+    },
+    {
+      "id": "timeline-wizard-toolbar",
+      "nome": "Timeline Wizard Toolbar",
+      "descricao": "Assistente rápido com 4 utilitários de timeline: fechar lacunas, fades em lote, limpar envelopes e selecionar até o fim.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 69,
+          "sha256": "e21f29d7cea4ff6cdf97656c0f3e04df43992499b2218c9cf6e30c5451a5101e"
+        },
+        {
+          "caminho": "TimelineWizardToolbar.cs",
+          "tamanho": 3398,
+          "sha256": "e0de0bcfbed1e617534c17498e2886cad1aace9a4954ef0d53417db1704e0785"
+        }
+      ],
+      "tags": [
+        "assistente",
+        "timeline",
+        "utilitarios",
+        "fades"
+      ]
+    },
+    {
+      "id": "track-cleaner",
+      "nome": "Track Cleaner",
+      "descricao": "Varre o projeto e exclui todas as faixas de vídeo e áudio que não contêm eventos ou envelopes ativos.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 60,
+          "sha256": "dbe0d1a49d084f3d33f09a79f527365dc71f231d1c95f0c21b3da1bcebab9a97"
+        },
+        {
+          "caminho": "TrackCleaner.cs",
+          "tamanho": 1416,
+          "sha256": "ec8e2654294097ece9d48974b74ed334127e9b350b60f72afe811ecf3351147c"
+        }
+      ],
+      "tags": [
+        "faixas",
+        "limpeza",
+        "organizacao"
+      ]
+    },
+    {
+      "id": "velocity-curve-presets",
+      "nome": "Velocity Curve Presets",
+      "descricao": "Aplica curvas prontas de aceleração e câmera lenta (Ramp Up, Ramp Down, Speed Pulse, Freeze Frame) no envelope de Velocity.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 68,
+          "sha256": "76b85e7747f72a2810b891c1d49d57551129737a000b4a78b73e420bca698056"
+        },
+        {
+          "caminho": "VelocityCurvePresets.cs",
+          "tamanho": 4234,
+          "sha256": "561a7cf186e5335b3dbf880e6139f387a90dbb9752505afec9f8b92366a5dbc4"
+        }
+      ],
+      "tags": [
+        "velocity",
+        "speed-ramp",
+        "envelope",
+        "camera-lenta"
+      ]
+    },
+    {
+      "id": "video-wall-grid",
+      "nome": "Multi-Track Video Wall & Grid",
+      "descricao": "Organiza automaticamente múltiplas faixas de vídeo em grades 2x2, 3x3 ou 4x4 calculando o enquadramento em Pan/Crop.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 61,
+          "sha256": "db8e62d8fa26b2c9f849eadc287f2737ccfc239cc4311fdb3d3c5e97a0027527"
+        },
+        {
+          "caminho": "VideoWallGrid.cs",
+          "tamanho": 3486,
+          "sha256": "591aa4b0c69b9f2967f44b5d0a89516bffd84851ef95d43d16ef521461818177"
+        }
+      ],
+      "tags": [
+        "grade",
+        "video-wall",
+        "composicao",
+        "pan-crop"
+      ]
+    },
+    {
+      "id": "voice-auto-ducker",
+      "nome": "Voice Auto-Ducker",
+      "descricao": "Gera pontos de envelope de volume automaticamente na faixa de música sempre que há eventos de fala na faixa de narração.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 63,
+          "sha256": "6bcf53742d5790a9dc6368242bf652330f1e6cd9df445a4103aacbab129fc892"
+        },
+        {
+          "caminho": "VoiceAutoDucker.cs",
+          "tamanho": 4387,
+          "sha256": "855a6ae67a70c47c13da1275350ace6ced5b9c7b457193e0b95c258f7b8306dc"
+        }
+      ],
+      "tags": [
+        "ducking",
+        "audio",
+        "envelope",
+        "narracao"
+      ]
+    },
+    {
+      "id": "waveform-audio-sync",
+      "nome": "Waveform Audio Sync",
+      "descricao": "Alinha automaticamente eventos de áudio WAV selecionados com o áudio guia da primeira faixa usando correlação de envelope RMS.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "Apache-2.0",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 65,
+          "sha256": "487d92447fe33435470cdd0432c0f3434b7fb3c2bf42b0e49e49484d41b80f2d"
+        },
+        {
+          "caminho": "WaveformAudioSync.cs",
+          "tamanho": 5869,
+          "sha256": "326380eaac55da418aaa07f5f892ee5c67d8ab166441034d381dc6d481fc158f"
+        }
+      ],
+      "tags": [
+        "audio",
+        "sincronizar",
+        "waveform",
+        "multicam"
+      ]
+    },
+    {
+      "id": "whisper-transcriber",
+      "nome": "Whisper Transcriber",
+      "descricao": "Executa o Whisper instalado localmente no áudio selecionado e importa o arquivo .srt transcrito diretamente como regiões.",
+      "versao": "1.0.0",
+      "tipo": "extensao",
+      "autor": "Contribuidores do Neoveg",
+      "licenca": "MIT",
+      "fonte": "original",
+      "neoveg_min": "0.6.0",
+      "entrada": "extensao.json",
+      "arquivos": [
+        {
+          "caminho": "extensao.json",
+          "tamanho": 66,
+          "sha256": "497ec5507b988c423a5ba7a1952c6da090b83e3f59ce348eece8484131d886b8"
+        },
+        {
+          "caminho": "WhisperTranscriber.cs",
+          "tamanho": 3738,
+          "sha256": "11908f45ca85ba41d668b03caffc7e1770d09ffa758f9403de5363285f446c18"
+        }
+      ],
+      "tags": [
+        "whisper",
+        "transcricao",
+        "legendas",
+        "audio"
       ]
     }
   ]

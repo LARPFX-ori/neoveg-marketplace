@@ -1,0 +1,22 @@
+{
+  "id": "ffmpeg-proxy-manager",
+  "nome": "FFmpeg Proxy Manager",
+  "descricao": "Gera proxies leves em lote usando o FFmpeg instalado no sistema e alterna instantaneamente entre proxy e original.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "FfmpegProxyManager.cs"
+  ],
+  "tags": [
+    "proxy",
+    "ffmpeg",
+    "desempenho",
+    "midia"
+  ]
+}

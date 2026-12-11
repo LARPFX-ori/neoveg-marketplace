@@ -1,0 +1,22 @@
+{
+  "id": "project-archiver",
+  "nome": "Project Collector & Zip",
+  "descricao": "Copia todas as mídias utilizadas na timeline para uma pasta organizada de arquivamento junto com um manifesto do projeto.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "ProjectCollectorZip.cs"
+  ],
+  "tags": [
+    "arquivar",
+    "backup",
+    "midia",
+    "projeto"
+  ]
+}

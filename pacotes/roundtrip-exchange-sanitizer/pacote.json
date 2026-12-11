@@ -1,0 +1,22 @@
+{
+  "id": "roundtrip-exchange-sanitizer",
+  "nome": "Roundtrip Exchange Sanitizer",
+  "descricao": "Prepara projetos para exportação EDL/FCPXML/OTIO quantizando cortes, removendo faixas vazias e verificando mídias offline.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "Apache-2.0",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "RoundtripExchangeSanitizer.cs"
+  ],
+  "tags": [
+    "edl",
+    "fcpxml",
+    "otio",
+    "intercambio"
+  ]
+}

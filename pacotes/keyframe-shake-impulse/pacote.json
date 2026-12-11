@@ -1,0 +1,22 @@
+{
+  "id": "keyframe-shake-impulse",
+  "nome": "Keyframe Shake & Impulse",
+  "descricao": "Gera quadros-chave procedurais de vibração de câmera, zoom de impacto e rotação no Pan/Crop dos eventos de vídeo selecionados.",
+  "versao": "1.0.0",
+  "tipo": "extensao",
+  "autor": "Contribuidores do Neoveg",
+  "licenca": "MIT",
+  "fonte": "original",
+  "neoveg_min": "0.6.0",
+  "entrada": "extensao.json",
+  "arquivos": [
+    "extensao.json",
+    "KeyframeShakeImpulse.cs"
+  ],
+  "tags": [
+    "shake",
+    "keyframes",
+    "pan-crop",
+    "animacao"
+  ]
+}
